@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1091299605574",
+    "project_id": "fir-authentication-5e235",
+    "storage_bucket": "fir-authentication-5e235.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091299605574:android:25b7a8302b71c8a68c1e47",
+        "android_client_info": {
+          "package_name": "com.example.flutter_firebase_login_authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBO_rBPwzzgtGmrTrp-VttCa-RTMDnBY5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
