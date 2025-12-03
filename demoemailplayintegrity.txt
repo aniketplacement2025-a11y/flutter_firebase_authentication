@@ -1,0 +1,21 @@
+https://youtu.be/6di0O-MrgaQ?si=q8wOpnpbsE7BRfAB
+
+
+GOOGLE CLOUD CONSOLE
+
+demoemailplayintegrity
+
+388040975084
+
+https://cloud.google.com/iam/docs/service-accounts-create
+
+
+
+"Step 4: Enable App Check in Firebase Console
+Go to Firebase Console → App Check
+Click "Get Started"
+Select your Android app
+Choose "Play Integrity" as provider
+Click "Save"" START WORK WITH THIS STEP ON dEEPSEEK
+("https://chat.deepseek.com/a/chat/s/642704d7-6460-4fff-a816-ad480ddc1b44")
+CHAT ID.

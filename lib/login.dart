@@ -1,5 +1,9 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_firebase_login_authentication/forgot.dart';
+import 'package:flutter_firebase_login_authentication/signup.dart';
+import 'package:get/get.dart';
+import 'package:get/get_core/src/get_main.dart';
 
 class Login extends StatefulWidget {
   const Login({super.key});
@@ -42,9 +46,23 @@ class _LoginState extends State<Login> {
               onPressed: (() => signIn()),
               child: Text("Login"),
           ),
+
+          SizedBox(height: 30),
+
+          ElevatedButton(
+            onPressed: (() => Get.to(Signup())),
+            child: Text("Register Now"),
+          ),
+
+          SizedBox(height: 30),
+
+          ElevatedButton(
+            onPressed: (() => Get.to(Forgot())),
+            child: Text("Forgot Password"),
+          ),
         ],
       ),
-    ),
+     ),
     );
   }
 }
